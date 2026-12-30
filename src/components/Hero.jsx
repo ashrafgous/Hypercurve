@@ -20,7 +20,7 @@ export default function Hero() {
           in <span className="hc-underline">21 days.</span>
         </h1>
         <p>
-          For $4,997, we design and build your web or mobile app with an agreed
+          For $1,997, we design and build your web or mobile app with an agreed
           scope and 15 days of post-launch support.
         </p>
         <div className="hc-hero-actions">
